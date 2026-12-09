@@ -1,0 +1,21 @@
+
+.cp-dashboard-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fb;
+}
+
+.cp-dashboard-content {
+  width: 100%;
+  flex: 1;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 4%;
+}
+
+@media (max-width: 700px) {
+  .cp-dashboard-content {
+    padding: 18px 4%;
+  }
+}

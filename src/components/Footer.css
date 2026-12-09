@@ -1,0 +1,150 @@
+
+.cp-footer {
+  background: #101e32;
+  color: #d6deea;
+  margin-top: 55px;
+  padding: 48px 5% 0;
+}
+
+.cp-footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 70px;
+  padding-bottom: 40px;
+}
+
+/* Brand */
+
+.cp-footer-brand h2 {
+  color: #ffffff;
+  font-size: 25px;
+  margin: 0 0 15px;
+  font-weight: 750;
+}
+
+.cp-footer-brand h2 span {
+  color: #54b4f2;
+}
+
+.cp-footer-brand > p {
+  max-width: 430px;
+  color: #aebbd0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Social links */
+
+.cp-social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.cp-social-links a {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #20334e;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cp-social-links a:hover {
+  background: #0875c9;
+  transform: translateY(-4px);
+}
+
+/* Contact */
+
+.cp-footer-contact h3 {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0 0 22px;
+}
+
+.cp-footer-contact p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #b8c5d7;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 14px 0;
+}
+
+.cp-footer-contact p svg {
+  color: #54b4f2;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.cp-footer-contact a {
+  color: #b8c5d7;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.cp-footer-contact a:hover {
+  color: #ffffff;
+}
+
+.cp-footer-website {
+  display: inline-block;
+  margin-top: 12px;
+  color: #54b4f2 !important;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* Bottom */
+
+.cp-footer-bottom {
+  max-width: 1300px;
+  margin: auto;
+  min-height: 65px;
+  border-top: 1px solid #293a50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.cp-footer-bottom p {
+  color: #91a0b5;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .cp-footer {
+    padding: 38px 6% 0;
+    margin-top: 35px;
+  }
+
+  .cp-footer-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-bottom: 30px;
+  }
+
+  .cp-footer-brand h2 {
+    font-size: 22px;
+  }
+
+  .cp-footer-bottom {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 18px 0;
+  }
+}
