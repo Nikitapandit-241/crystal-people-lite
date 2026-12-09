@@ -214,13 +214,6 @@ This project uses demonstration login credentials and client-side role protectio
 - More detailed employee performance visualizations.
 - Enhanced authentication and authorization.
 
-## Author
-
-**Piyush Kumar**
-
-GitHub: [piyushkumar2442](https://github.com/piyushkumar2442)
-
----
 
 **Crystal People Lite** — Simplifying employee performance tracking through meaningful feedback and AI-powered insights.
 ## Author
